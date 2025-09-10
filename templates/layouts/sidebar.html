@@ -1,0 +1,127 @@
+{% load static %}
+<aside id="sidebar" class="expand">
+  <div class="my-3"></div>
+  <div class="btn-group mx-3" id="m-usuario">
+    <button class="btn btn-blanco1-usr dropdown-toggle d-flex sidebar-item" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false" style="border: 0; border-radius: 9px;">
+      <i class="icon-preview material-icons">perm_identity</i>
+      <span class="d-none d-md-inline">Usuario&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> <!-- Solo mostrar el nombre de usuario en pantallas más grandes -->
+    </button>
+    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+      <li>
+        {% comment %} <a class="dropdown-item d-flex align-items-center" href="{% url 'loginpage' %}"> {% endcomment %}
+          <!-- Cambié el href aquí -->
+          <i class="material-icons me-2">input</i>
+          <span style="font-size: 0.89rem;">Cerrar Sesión</span> <!-- Tamaño de fuente reducido -->
+        </a>
+      </li>
+    </ul>
+  </div>
+  {% comment %} <div class="btn-group dropend">
+    <button type="button" class="btn btn-blanco1 dropdown-toggle icon-preview3" data-bs-toggle="dropdown" aria-expanded="false"><i class="material-icons">perm_identity</i></button>
+    <ul class="dropdown-menu">
+      <li>
+        <a class="dropdown-item d-flex align-items-center" href="{% url 'loginpage' %}">
+          <i class="material-icons">input</i>
+          <span style="font-size: 0.89rem;">Cerrar Sesión</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="d-flex mt-5">
+    <div class="col-md-3" id="the-avenger">
+      <button class="toggle-btn" type="button">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons" style="color: var(--rojo1);">menu</i>
+          <span id="titulo-menu" class="ms-1 fw-bold" style="color:var(--rojo1);">MENÚ</span>
+        </div>
+      </button>
+    </div>
+  </div>
+  <hr class="mx-3 my-0" style="border:1px solid black;opacity:1;" />
+  <ul class="sidebar-nav" id="the-hr">
+    <li class="sidebar-item">
+      <a href="#" class="sidebar-link">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons">stay_current_landscape</i><span>Botones</span>
+        </div>
+      </a>
+    </li>
+    <li class="sidebar-item" id="the-pride">
+      <a href="#" class="sidebar-link">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons">g_translate</i><span>Tipografía</span>
+        </div>
+      </a>
+    </li>
+    <li class="sidebar-item" id="the-exe">
+      <a href="#" class="sidebar-link">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons">notifications_none</i><span>Notificaciones</span>
+        </div>
+      </a>
+    </li>
+    <li class="sidebar-item" id="the-ton">
+      <a href="#Iconos" class="sidebar-link" data-bs-toggle="collapse">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons">done_all</i>
+          <span>Íconos</span>
+        </div>
+      </a>
+      <ul id="Iconos" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar">
+        <li class="sidebar-item" style="margin-left: 5%;">
+          <a href="#" class="sidebar-link">
+            <div class="icon-preview2 col s6 m3">
+              <img src="{% static 'icons/Materialize-32x32.png' %}" alt="material-icons" role="img" focusable="false" width="23" height="23" />
+              <span>aterialize</span>
+            </div>
+          </a>
+        </li>
+        <li class="sidebar-item" style="margin-left: 5%;">
+          <a href="#" class="sidebar-link">
+            <div class="icon-preview2 col s6 m3">
+              <img src="{% static 'icons/Bootstrap-32x32.png' %}" alt="bootstrap-icons" role="img" focusable="false" width="23" height="23" style="margin-bottom:4px;" />
+              <span>ootstrap</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li class="sidebar-item" id="the-bond">
+      <a href="#" class="sidebar-link">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons">web</i><span>Formularios</span>
+        </div>
+      </a>
+    </li>
+    <li class="sidebar-item" id="the-strike">
+      <a href="#Tablas" class="sidebar-link" data-bs-toggle="collapse">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons">grid_on</i><span>Tablas</span>
+        </div>
+      </a>
+      <ul id="Tablas" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar">
+        <li class="sidebar-item" style="margin-left: 5%;">
+          <a href="#" class="sidebar-link">
+            <div class="icon-preview col s6 m3">
+              <i class="material-icons">web_asset</i><span>Tabla Básica</span>
+            </div>
+          </a>
+        </li>
+        <li class="sidebar-item" style="margin-left: 5%;">
+          <a href="#" class="sidebar-link">
+            <div class="icon-preview col s6 m3">
+              <i class="material-icons">subtitles</i><span>Tabla Avanzada</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li class="sidebar-item">
+      <a href="{% url 'loginpage' %}" class="sidebar-link">
+        <div class="icon-preview col s6 m3">
+          <i class="material-icons" id="the-rear">perm_identity</i><span>Login</span>
+        </div>
+      </a>
+    </li>
+  </ul> {% endcomment %}
+</aside>

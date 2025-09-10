@@ -1,0 +1,70 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      {% block title %}
+
+      {% endblock %}
+    </title>
+
+    {% comment %} <link rel="icon" href="{% static 'img/favicon.ico' %}" type="image/x-icon" /> {% endcomment %}
+
+    <link rel="stylesheet" href="{% static 'bootstrap/dist/css/bootstrap.min.css' %}" />
+
+    {% comment %} <link rel="stylesheet" href="{% static 'css/style.css' %}" /> {% endcomment %}
+
+    <link rel="stylesheet" href="{% static 'icons-main/fonts/bootstrap-icons.min.css' %}" />
+
+    {% block css %}
+
+    {% endblock %}
+  </head>
+  <body style="{% block style_body %}
+
+    {% endblock %}">
+    {% block header %}
+
+    {% endblock %}
+
+    {% block sidebar %}
+
+    {% endblock %}
+
+    {% comment %} {% include './header.html' %} {% endcomment %}
+
+    {% comment %} {% include './sidebar.html' %} {% endcomment %}
+
+    <div class="wrapper">
+      <!-- Contenido -->
+      <div class="container-fluid">
+        {% block contenido %}
+
+        {% endblock %}
+      </div>
+    </div>
+
+    <script src="{% static 'bootstrap/dist/js/bootstrap.bundle.min.js' %}"></script>
+
+    <script src="{% static 'bootstrap/dist/js/bootstrap.min.js' %}"></script>
+
+    <script src="{% static 'bootstrap/js/jquery.min.js' %}"></script>
+
+    <script src="{% static 'plugins/sweetalert2/sweetalert2.min.js' %}"></script>
+
+    <script src="{% static 'validaciones/formu1.js' %}"></script>
+
+    {% comment %}
+
+    <script src="{% static 'js/plugins/' %}"></script>
+
+    <script src="{% static 'js/plugins/' %}"></script> {% endcomment %}
+
+    {% block js %}
+
+    {% endblock %}
+  </body>
+</html>
