@@ -1,0 +1,271 @@
+{% load static %}
+<html lang="es">
+  <!DOCTYPE html>
+  <html lang="es">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Learn Center - Aprende y Crece con Bootstrap</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+      <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+      <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+      <header class="bg-primary text-white py-2">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+          <nav class="navbar navbar-expand-md navbar-dark p-0">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link" href="#">ABOUT</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">COURSES</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">PROGRAMS</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">TEACHERS</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">ADMISSIONS</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">CONTACTS</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+          <div class="d-flex gap-2 mt-2 mt-md-0">
+            <a href="#"><img src="images/icon-facebook.png" alt="Facebook" class="social-icon" /></a>
+            <a href="#"><img src="images/icon-twitter.png" alt="Twitter" class="social-icon" /></a>
+            <a href="#"><img src="images/icon-email.png" alt="Email" class="social-icon" /></a>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero-bootstrap py-5 position-relative overflow-hidden">
+        <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between text-center text-lg-start">
+          <div class="hero-content-bootstrap col-12 col-lg-6 mb-4 mb-lg-0 pe-lg-4">
+            <img src="{% static '' %}images/logo-learn-center.png" alt="Learn Center Logo" class="logo-bootstrap mb-3" />
+            <h1 class="display-4 text-primary-dark fw-bold mb-4">We Will Open The World <br /> of knowledge for you!</h1>
+            <div class="d-grid gap-3 mx-auto mx-lg-0" style="max-width: 350px;">
+              <a href="#" class="btn btn-warning btn-lg d-flex align-items-center justify-content-center py-3">
+                <img src="{% static '' %}images/icon-professional.png" alt="Professional Development" class="btn-icon me-3" />
+                <span class="text-white text-uppercase fw-bold">PROFESSIONAL DEVELOPMENT</span>
+              </a>
+              <a href="#" class="btn btn-success btn-lg d-flex align-items-center justify-content-center py-3">
+                <img src="{% static '' %}images/icon-student.png" alt="Student Instruction" class="btn-icon me-3" />
+                <span class="text-white text-uppercase fw-bold">STUDENT INSTRUCTION</span>
+              </a>
+              <a href="#" class="btn btn-info btn-lg d-flex align-items-center justify-content-center py-3">
+                <img src="{% static '' %}images/icon-alternative.png" alt="Alternative Education" class="btn-icon me-3" />
+                <span class="text-white text-uppercase fw-bold">ALTERNATIVE EDUCATION</span>
+              </a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 text-center text-lg-end">
+            <img src="{% static '' %}images/hero-globe.png" alt="Globo y libros" class="img-fluid hero-globe-bootstrap" />
+          </div>
+        </div>
+      </section>
+
+      <section class="mission-section-bootstrap bg-white py-5 border-bottom">
+        <div class="container">
+          <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+              <div class="card h-100 text-center border-0 shadow-sm rounded-3 overflow-hidden transition-hover">
+                <img src="{% static '' %}images/mission-statement.jpg" class="card-img-top mission-img-bootstrap" alt="Our Mission Statement" />
+                <div class="card-body">
+                  <h3 class="card-title text-primary fs-4">Our Mission Statement</h3>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 text-center border-0 shadow-sm rounded-3 overflow-hidden transition-hover">
+                <img src="{% static '' %}images/performance-report.jpg" class="card-img-top mission-img-bootstrap" alt="Performance Report" />
+                <div class="card-body">
+                  <h3 class="card-title text-primary fs-4">Performance Report</h3>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 text-center border-0 shadow-sm rounded-3 overflow-hidden transition-hover">
+                <img src="{% static '' %}images/prospective-parents.jpg" class="card-img-top mission-img-bootstrap" alt="Prospective Parents" />
+                <div class="card-body">
+                  <h3 class="card-title text-primary fs-4">Prospective Parents</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="welcome-section-bootstrap bg-light py-5">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-8">
+              <h2 class="section-title-bootstrap text-primary-dark pb-2 mb-4 d-inline-block border-bottom border-primary border-2">WELCOME TO OUR CENTER</h2>
+              <p class="text-secondary mb-3">
+                <span class="fw-bold text-dark">Learn Center</span> is one of <span class="fw-bold text-dark">free website templates created by TemplateMonster.com team.</span>
+              </p>
+              <p class="text-secondary mb-3">
+                <span class="fw-bold text-dark">Learn Center Template</span> is optimized for 1024x768 screen resolution. It’s also XHTML & CSS valid. The CSS files are easy to modify as well. You can find more of our <a href="#" class="text-primary text-decoration-underline">free website templates</a> on the site.
+              </p>
+              <p class="text-secondary mb-4">
+                This <a href="#" class="text-primary text-decoration-underline">Learn Center Template</a> goes with two packages - with PSD files and without them. PSD source files are available for download for free for the registered members of TemplateMonster.com. The basic package (without PSD source files) is available for anyone without registration.
+              </p>
+              <a href="#" class="btn btn-primary btn-read-more-bootstrap">Read More</a>
+            </div>
+            <div class="col-lg-4">
+              <h2 class="section-title-bootstrap text-primary-dark pb-2 mb-4 d-inline-block border-bottom border-primary border-2">NEW PROGRAMS</h2>
+              <ul class="list-unstyled mt-3">
+                <li class="d-flex align-items-center mb-2 text-secondary-dark">
+                  <img src="{% static '' %}images/icon-arrow.png" alt="Arrow" class="arrow-icon me-2" /> International studies
+                </li>
+                <li class="d-flex align-items-center mb-2 text-secondary-dark">
+                  <img src="{% static '' %}images/icon-arrow.png" alt="Arrow" class="arrow-icon me-2" /> Modern & Language teaching
+                </li>
+                <li class="d-flex align-items-center mb-2 text-secondary-dark">
+                  <img src="{% static '' %}images/icon-arrow.png" alt="Arrow" class="arrow-icon me-2" /> Public school exams
+                </li>
+                <li class="d-flex align-items-center mb-2 text-secondary-dark">
+                  <img src="{% static '' %}images/icon-arrow.png" alt="Arrow" class="arrow-icon me-2" /> State testing Units
+                </li>
+                <li class="d-flex align-items-center mb-2 text-secondary-dark">
+                  <img src="{% static '' %}images/icon-arrow.png" alt="Arrow" class="arrow-icon me-2" /> Education Jobs
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="individual-approach-bootstrap bg-primary-dark text-white text-center py-5 border-top border-warning border-5 border-bottom">
+        <div class="container">
+          <h2 class="display-5 fw-bold mb-2">INDIVIDUAL APPROACH TO EDUCATION!</h2>
+          <p class="fs-5 fst-italic opacity-75">www.FreeLibros.me</p>
+        </div>
+      </section>
+
+      <section class="latest-news-section-bootstrap bg-white py-5">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-8">
+              <div class="card flex-lg-row p-3 shadow-sm bg-info-light border-0">
+                <img src="{% static '' %}images/news-image.jpg" class="card-img-top news-thumb-bootstrap me-lg-4 mb-3 mb-lg-0" alt="News Image" />
+                <div class="card-body p-0">
+                  <h3 class="card-title text-primary-dark fs-4 mb-3">Lorem ipsum dolor sit amet Lorem ipsum adipisicing elit lorem ipsum dolor sit amet.</h3>
+                  <p class="card-text text-secondary mb-4">Lorem Center Template goes with two packages - with PSD files and without them. PSD source files are available for download for free for the registered members of TemplateMonster.com. The basic package (without PSD source files) is available for anyone without registration.</p>
+                  <a href="#" class="btn btn-primary btn-read-more-bootstrap">Read More</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <h2 class="section-title-bootstrap text-primary-dark pb-2 mb-4 d-inline-block border-bottom border-primary border-2">LATEST NEWS</h2>
+              <ul class="list-unstyled">
+                <li class="d-flex align-items-start mb-3 pb-3 border-bottom border-dashed border-secondary-subtle">
+                  <span class="news-date-bootstrap bg-primary text-white p-2 rounded text-center me-3 flex-shrink-0">
+                    <span class="d-block fs-4 fw-bold lh-1">27</span>
+                    <span class="d-block text-uppercase fs-6">APRIL, 2011</span>
+                  </span>
+                  <p class="mb-0 text-secondary">Lorem ipsum dolor sit amet. Template uncia o mes.</p>
+                </li>
+                <li class="d-flex align-items-start mb-3 pb-3 border-bottom border-dashed border-secondary-subtle">
+                  <span class="news-date-bootstrap bg-primary text-white p-2 rounded text-center me-3 flex-shrink-0">
+                    <span class="d-block fs-4 fw-bold lh-1">27</span>
+                    <span class="d-block text-uppercase fs-6">APRIL, 2011</span>
+                  </span>
+                  <p class="mb-0 text-secondary">Lorem ipsum dolor. Ipsum dolor.</p>
+                </li>
+                <li class="d-flex align-items-start mb-3 pb-3">
+                  <span class="news-date-bootstrap bg-primary text-white p-2 rounded text-center me-3 flex-shrink-0">
+                    <span class="d-block fs-4 fw-bold lh-1">25</span>
+                    <span class="d-block text-uppercase fs-6">APRIL, 2011</span>
+                  </span>
+                  <p class="mb-0 text-secondary">Lorem ipsum dolor. Ipsum dolor.</p>
+                </li>
+              </ul>
+              <a href="#" class="btn btn-primary btn-read-more-bootstrap d-block text-center mt-4">Read More</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container border-bottom border-secondary pb-4 mb-4">
+          <div class="row g-4">
+            <div class="col-md-3 col-sm-6">
+              <h3 class="fs-5 text-primary mb-3">Address:</h3>
+              <p class="mb-1 text-secondary">
+                <span>Country:</span> USA
+              </p>
+              <p class="mb-1 text-secondary">
+                <span>City:</span> San Diego
+              </p>
+              <p class="mb-1 text-secondary">
+                <span>Address:</span> Beach St. 17
+              </p>
+              <p class="mb-0 text-secondary">
+                <span>Email:</span> <a href="mailto:mail@email.com" class="text-decoration-none text-secondary hover-white">mail@email.com</a>
+              </p>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <h3 class="fs-5 text-primary mb-3">Join in:</h3>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Signup</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Forum</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Promotions</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Lorem</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <h3 class="fs-5 text-primary mb-3">Why Us:</h3>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Lorem ipsum dolor</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Kontext adipis</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Giandipod tempor</a>
+                </li>
+                <li class="mb-2">
+                  <a href="#" class="text-decoration-none text-secondary hover-white">Indicum cubaboo</a>
+                </li>
+              </ul>
+            </div>
+            <div class="col-md-3 col-sm-6">
+              <h3 class="fs-5 text-primary mb-3">Newsletter:</h3>
+              <form class="d-flex mt-3">
+                <input type="email" class="form-control rounded-start-2 rounded-end-0 bg-dark-subtle text-white border-0" placeholder="Enter your email" />
+                <button type="submit" class="btn btn-primary rounded-start-0 rounded-end-2 px-3">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="container text-center text-secondary">
+          <p class="mb-1 fs-6">
+            Call Us Now: <span class="fw-bold text-white">1-800-567-8934</span>
+          </p>
+          <p class="fs-7">
+            <span>Free Website Templates</span> by <a href="http://www.templatemonster.com/" target="_blank" class="text-primary text-decoration-underline">TemplateMonster.com</a>
+          </p>
+        </div>
+      </footer>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    </body>
+  </html>
+</html>

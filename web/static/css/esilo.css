@@ -1,0 +1,212 @@
+/* Custom Variables and Reset */
+:root {
+    --bs-primary: #007bff; /* Azul vibrante */
+    --bs-primary-dark: #004d99; /* Azul oscuro para títulos */
+    --bs-secondary-dark: #555; /* Gris oscuro para texto */
+    --bs-info-light: #e0f2f7; /* Azul muy claro para fondos */
+    --bs-warning: #ff8c00; /* Naranja oscuro */
+    --bs-success: #28a745; /* Verde */
+    --bs-info: #17a2b8; /* Turquesa */
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Override Bootstrap Defaults where needed */
+.text-primary-dark {
+    color: var(--bs-primary-dark) !important;
+}
+.text-secondary-dark {
+    color: var(--bs-secondary-dark) !important;
+}
+.bg-primary-dark {
+    background-color: var(--bs-primary-dark) !important;
+}
+.bg-info-light {
+    background-color: var(--bs-info-light) !important;
+}
+.border-dashed {
+    border-style: dashed !important;
+}
+.border-secondary-subtle {
+    border-color: #ddd !important;
+}
+
+/* Top Bar - Social Icons */
+.social-icon {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1); /* Makes icons white */
+    transition: transform 0.2s ease;
+}
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Hero Section Custom Styles */
+.hero-bootstrap {
+    background: linear-gradient(to right, #e0f2f7, #cceeff); /* Degradado azul claro */
+}
+
+.logo-bootstrap {
+    width: 200px;
+}
+
+.hero-buttons .btn-lg {
+    font-size: 1.1em;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border: none; /* Elimina el borde predeterminado de Bootstrap */
+}
+
+.hero-buttons .btn-lg:hover {
+    transform: translateY(-3px);
+}
+
+.btn-icon {
+    width: 30px;
+    height: 30px;
+    filter: brightness(0) invert(1); /* Hace los iconos blancos */
+}
+
+.hero-globe-bootstrap {
+    max-width: 600px;
+    margin-left: auto; /* Alinea a la derecha en pantallas grandes */
+    margin-right: 0;
+}
+
+/* Mission Section Custom Styles */
+.mission-img-bootstrap {
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 1px solid #eee;
+}
+
+.transition-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.transition-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Welcome Section Custom Styles */
+.section-title-bootstrap {
+    font-size: 2.2em;
+    font-weight: 700;
+    border-bottom-width: 2px !important;
+}
+
+.arrow-icon {
+    width: 16px;
+    height: 16px;
+    /* Filtrar a azul */
+    filter: invert(30%) sepia(80%) saturate(2000%) hue-rotate(200deg) brightness(90%) contrast(100%);
+}
+
+.btn-read-more-bootstrap {
+    padding: 10px 20px;
+    font-weight: 600;
+}
+
+/* Individual Approach Section Custom Styles */
+.individual-approach-bootstrap {
+    background-color: var(--bs-primary-dark);
+}
+
+/* Latest News Section Custom Styles */
+.news-thumb-bootstrap {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+    flex-shrink: 0; /* Evita que la imagen se encoja en flexbox */
+}
+
+.news-date-bootstrap {
+    min-width: 70px; /* Asegura un ancho mínimo para la fecha */
+}
+
+/* Footer Custom Styles */
+.footer-col p span {
+    font-weight: 600;
+    color: #fff;
+    margin-right: 5px;
+}
+.footer-col .hover-white:hover {
+    color: #fff !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991.98px) { /* Lg breakpoint */
+    .hero-content-bootstrap {
+        padding-right: 0 !important;
+        margin-top: 40px;
+    }
+    .hero-globe-bootstrap {
+        max-width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .hero-bootstrap .container {
+        flex-direction: column-reverse !important; /* Globo arriba, contenido abajo */
+    }
+    .news-thumb-bootstrap {
+        width: 100% !important;
+        height: 200px !important;
+        margin-bottom: 20px !important;
+        margin-right: 0 !important;
+    }
+    .latest-news-section-bootstrap .card {
+        flex-direction: column !important;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 767.98px) { /* Md breakpoint */
+    .hero-content-bootstrap .logo-bootstrap {
+        width: 150px;
+    }
+    .hero-content-bootstrap h1 {
+        font-size: 2.5em;
+    }
+    .section-title-bootstrap {
+        font-size: 1.8em;
+        text-align: center;
+        width: 100%; /* Para que el borde se vea completo */
+    }
+    .individual-approach-bootstrap h2 {
+        font-size: 2em;
+    }
+    .individual-approach-bootstrap p {
+        font-size: 1em;
+    }
+    .footer-col {
+        text-align: center;
+    }
+    .footer-col .newsletter form {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 575.98px) { /* Sm breakpoint */
+    .hero-content-bootstrap h1 {
+        font-size: 2em;
+    }
+    .hero-buttons .btn-lg {
+        font-size: 0.9em;
+        padding: 10px 15px;
+    }
+    .btn-icon {
+        width: 25px;
+        height: 25px;
+    }
+    .hero-globe-bootstrap {
+        max-width: 300px;
+    }
+}

@@ -1,0 +1,727 @@
+/* Estilos Generales y Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    /* Elimina espacio extra debajo de las imágenes */
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: #007bff;
+    /* Azul vibrante */
+    color: #fff;
+    padding: 10px 0;
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    /* Permite que los elementos se envuelvan en pantallas pequeñas */
+}
+
+.main-menu ul {
+    display: flex;
+    gap: 20px;
+}
+
+.main-menu a {
+    color: #fff;
+    font-weight: 600;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.main-menu a:hover {
+    color: #cceeff;
+    /* Azul más claro al pasar el ratón */
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #e0f2f7;
+    /* Azul muy claro */
+    padding: 60px 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    /* Para contener la imagen del globo */
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 2;
+    /* Asegura que el contenido esté por encima de la imagen de fondo si hubiera */
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 40px;
+}
+
+.hero-content .logo {
+    width: 200px;
+    /* Ajusta según el tamaño de tu logo */
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3.2em;
+    color: #004d99;
+    /* Azul oscuro */
+    margin-bottom: 30px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 350px;
+}
+
+.hero-buttons .button {
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    border-radius: 5px;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.hero-buttons .button img {
+    width: 30px;
+    height: 30px;
+    margin-right: 15px;
+    filter: brightness(0) invert(1);
+    /* Hace los iconos blancos */
+}
+
+.button-professional {
+    background-color: #ff8c00;
+    /* Naranja oscuro */
+}
+
+.button-professional:hover {
+    background-color: #e67e00;
+    transform: translateY(-3px);
+}
+
+.button-student {
+    background-color: #28a745;
+    /* Verde */
+}
+
+.button-student:hover {
+    background-color: #218838;
+    transform: translateY(-3px);
+}
+
+.button-alternative {
+    background-color: #17a2b8;
+    /* Turquesa */
+}
+
+.button-alternative:hover {
+    background-color: #138496;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 300px;
+    text-align: right;
+}
+
+.hero-image .globe-image {
+    width: 100%;
+    /* Ajusta según el diseño, puede ser un valor fijo o porcentaje */
+    max-width: 600px;
+    /* Máximo tamaño del globo */
+}
+
+
+/* Mission Section */
+.mission-section {
+    padding: 40px 0;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.mission-section .container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.mission-item {
+    flex: 1;
+    min-width: 280px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fff;
+}
+
+.mission-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.mission-item img {
+    width: 100%;
+    height: 180px;
+    /* Altura fija para las imágenes */
+    object-fit: cover;
+    /* Asegura que la imagen cubra el área sin distorsionarse */
+    border-bottom: 1px solid #eee;
+}
+
+.mission-item h3 {
+    font-size: 1.4em;
+    color: #007bff;
+    padding: 15px;
+}
+
+/* Welcome Section */
+.welcome-section {
+    padding: 60px 0;
+    background-color: #f9f9f9;
+}
+
+.welcome-section .container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.welcome-content {
+    flex: 2;
+    /* Toma más espacio */
+    min-width: 300px;
+}
+
+.welcome-content h2,
+.new-programs h2 {
+    font-size: 2.2em;
+    color: #004d99;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    display: inline-block;
+    /* Para que el borde sea solo debajo del texto */
+}
+
+.welcome-content p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.welcome-content .highlight {
+    font-weight: 600;
+    color: #000;
+}
+
+.welcome-content p a {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+.btn-read-more {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+}
+
+.btn-read-more:hover {
+    background-color: #0056b3;
+}
+
+.new-programs {
+    flex: 1;
+    /* Toma menos espacio */
+    min-width: 280px;
+}
+
+.new-programs ul {
+    margin-top: 20px;
+}
+
+.new-programs li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    color: #555;
+    font-size: 1.1em;
+}
+
+.new-programs li img {
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+    filter: invert(30%) sepia(80%) saturate(2000%) hue-rotate(200deg) brightness(90%) contrast(100%);
+    /* Color azul */
+}
+
+/* Individual Approach Section */
+.individual-approach {
+    background-color: #004d99;
+    /* Azul oscuro */
+    color: #fff;
+    text-align: center;
+    padding: 50px 0;
+    border-top: 5px solid #ff8c00;
+    /* Naranja como en el diseño */
+    border-bottom: 5px solid #ff8c00;
+}
+
+.individual-approach h2 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.individual-approach p {
+    font-size: 1.2em;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+/* Latest News Section */
+.latest-news-section {
+    padding: 60px 0;
+    background-color: #fff;
+}
+
+.latest-news-section .container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.news-article {
+    flex: 2;
+    min-width: 300px;
+    display: flex;
+    gap: 20px;
+    background-color: #f4f9fd;
+    /* Fondo azul claro */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.news-article .news-thumb {
+    width: 180px;
+    /* Ancho fijo para la imagen */
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.news-article .news-text h3 {
+    font-size: 1.5em;
+    color: #004d99;
+    margin-bottom: 10px;
+}
+
+.news-article .news-text p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.latest-news {
+    flex: 1;
+    min-width: 280px;
+}
+
+.latest-news h2 {
+    font-size: 2.2em;
+    color: #004d99;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.latest-news .news-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #ddd;
+}
+
+.latest-news .news-item:last-of-type {
+    border-bottom: none;
+}
+
+.latest-news .news-date {
+    background-color: #007bff;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-align: center;
+    margin-right: 15px;
+    line-height: 1;
+    min-width: 65px;
+    /* Para mantener el tamaño fijo */
+}
+
+.latest-news .news-date .day {
+    display: block;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+.latest-news .news-date .month {
+    display: block;
+    font-size: 0.8em;
+    text-transform: uppercase;
+}
+
+.latest-news .news-item p {
+    color: #555;
+    font-size: 1.05em;
+}
+
+.latest-news .view-all {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 50px 0 20px;
+}
+
+footer .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #555;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 220px;
+}
+
+.footer-col h3 {
+    font-size: 1.4em;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.footer-col p,
+.footer-col li {
+    margin-bottom: 10px;
+    color: #bbb;
+}
+
+.footer-col p span {
+    font-weight: 600;
+    color: #fff;
+    margin-right: 5px;
+}
+
+.footer-col a {
+    color: #bbb;
+    transition: color 0.3s ease;
+}
+
+.footer-col a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col .newsletter form {
+    display: flex;
+    margin-top: 15px;
+}
+
+.footer-col .newsletter input[type="email"] {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    background-color: #444;
+    color: #fff;
+    font-size: 1em;
+}
+
+.footer-col .newsletter input[type="email"]::placeholder {
+    color: #888;
+}
+
+.footer-col .newsletter button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1em;
+    font-weight: 600;
+}
+
+.footer-col .newsletter button:hover {
+    background-color: #0056b3;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.9em;
+    color: #bbb;
+}
+
+.footer-bottom p {
+    margin-bottom: 5px;
+}
+
+.footer-bottom p span {
+    font-weight: 600;
+    color: #fff;
+}
+
+.footer-bottom a {
+    color: #007bff;
+    text-decoration: underline;
+}
+
+.footer-bottom a:hover {
+    color: #fff;
+}
+
+
+/* --- Media Queries para Responsive Design --- */
+
+/* Tabletas y pantallas más pequeñas (menos de 992px) */
+@media (max-width: 992px) {
+    .top-nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .social-icons {
+        margin-top: 10px;
+    }
+
+    .hero .container {
+        flex-direction: column-reverse;
+        /* Imagen arriba, contenido abajo */
+        text-align: center;
+    }
+
+    .hero-content {
+        padding-right: 0;
+        margin-top: 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+
+    .hero-buttons {
+        margin: 0 auto;
+    }
+
+    .hero-image {
+        text-align: center;
+    }
+
+    .hero-image .globe-image {
+        max-width: 400px;
+    }
+
+    .mission-section .container {
+        justify-content: center;
+    }
+
+    .mission-item {
+        max-width: 350px;
+    }
+
+    .welcome-section .container,
+    .latest-news-section .container {
+        flex-direction: column;
+    }
+
+    .welcome-content,
+    .new-programs,
+    .news-article,
+    .latest-news {
+        min-width: unset;
+        /* Reinicia el min-width */
+        width: 100%;
+        /* Ocupa todo el ancho disponible */
+    }
+
+    .news-article {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .news-article .news-thumb {
+        width: 100%;
+        height: 200px;
+        margin-bottom: 20px;
+    }
+
+    footer .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-col {
+        text-align: center;
+        margin-bottom: 20px;
+        min-width: unset;
+        width: 100%;
+    }
+
+    .footer-col .newsletter form {
+        justify-content: center;
+    }
+}
+
+/* Teléfonos móviles (menos de 576px) */
+@media (max-width: 576px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .main-menu ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 2em;
+    }
+
+    .hero-buttons .button {
+        padding: 12px 15px;
+        font-size: 1em;
+    }
+
+    .hero-buttons .button img {
+        width: 25px;
+        height: 25px;
+        margin-right: 10px;
+    }
+
+    .mission-item {
+        width: 100%;
+    }
+
+    .mission-item img {
+        height: 150px;
+    }
+
+    .welcome-content h2,
+    .new-programs h2,
+    .latest-news h2 {
+        font-size: 1.8em;
+        text-align: center;
+    }
+
+    .individual-approach h2 {
+        font-size: 2em;
+    }
+
+    .individual-approach p {
+        font-size: 1em;
+    }
+
+    .footer-col .newsletter input[type="email"],
+    .footer-col .newsletter button {
+        font-size: 0.9em;
+        padding: 8px 12px;
+    }
+
+    .footer-bottom {
+        font-size: 0.8em;
+    }
+}

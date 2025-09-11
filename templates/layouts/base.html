@@ -17,7 +17,7 @@
 
     {% comment %} <link rel="stylesheet" href="{% static 'css/style.css' %}" /> {% endcomment %}
 
-    <link rel="stylesheet" href="{% static 'icons-main/fonts/bootstrap-icons.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'icons-main/font/bootstrap-icons.min.css' %}" />
 
     {% block css %}
 
@@ -26,13 +26,13 @@
   <body style="{% block style_body %}
 
     {% endblock %}">
-    {% block header %}
+    {% comment %} {% block header %}
 
     {% endblock %}
 
     {% block sidebar %}
 
-    {% endblock %}
+    {% endblock %} {% endcomment %}
 
     {% comment %} {% include './header.html' %} {% endcomment %}
 
