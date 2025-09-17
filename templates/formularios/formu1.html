@@ -29,24 +29,69 @@
 
       <div class="row">
         <div class="card card-body">
-          <form class="needs-validation" novalidate>
-            1. Campo de Nombre (Requerido): Valida que el campo "Nombre" no esté vacío.<div class="mb-3">
+          <form class="" id="frm" novalidate>
+            {% comment %} 1. Campo de Nombre (Requerido): Valida que el campo "Nombre" no esté vacío.<div class="mb-3"> {% endcomment %}
               <div class="mb-3">
                 <label for="nombre" class="form-label">Nombre</label>
-                <input type="text" class="form-control" id="nombre" required />
-                <div class="invalid-feedback">Por favor, ingrese su nombre.</div>
+                <input type="text" class="form-control" id="nombre" value="" />
+                <div id="alert1" class="invalid-feedback"></div>
+              </div>
+
+              <div class="mb-3">
+                <label for="password" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="password" value="">
+                <div id="alert2" class="invalid-feedback"></div>
               </div>
 
               <div class="row">
-                <div class="col-12">
+                <div class="d-grid gap-2">
                   <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
                 </div>
+              </div>
+          </form>
+        </div>
+      </div>
+      <br />
+
+      {% comment %} <div class="row">
+        <div class="card card-body">
+          <form class="needs-validation" novalidate>
+            <div class="row">
+              <div class="mb-3">
+                <label for="apellido" class="form-label">Apellido</label>
+                <input type="text" class="form-control" id="apellido" minlength="3" required />
+                <div class="invalid-feedback">El apellido debe tener al menos 3 caracteres.</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
             </div>
           </form>
         </div>
       </div>
       <br />
+
+      <div class="row">
+        <div class="card card-body">
+          <form class="needs-validation" novalidate>
+            <div class="row">
+              <div class="mb-3">
+                <label for="username" class="form-label">Nombre de Usuario</label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text">@</span>
+                  <input type="text" class="form-control" id="username" pattern="[a-z0-9]+" required />
+                  <div class="invalid-feedback">Solo se permiten letras minúsculas y números.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <br />
+
       <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
@@ -74,6 +119,11 @@
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+                <div class="mb-3">
+                <label for="password" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" required>
+                <div class="invalid-feedback">La contraseña debe tener al menos 8 caracteres, una mayúscula, una minúscula y un número.</div>
+              </div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -87,6 +137,79 @@
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label for="age" class="form-label">Edad</label>
+  <input type="number" class="form-control" id="age" min="18" required>
+  <div class="invalid-feedback">Debe ser mayor de 18 años.</div>
+</div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <br /> 
+      <div class="row">
+        <div class="card card-body">
+          <form class="needs-validation" novalidate>
+            <div class="row">
+              <div class="mb-3">
+  <label for="phone" class="form-label">Número de Teléfono</label>
+  <input type="tel" class="form-control" id="phone" pattern="[0-9]{10}" required>
+  <div class="invalid-feedback">El teléfono debe tener 10 dígitos (solo números).</div>
+</div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <br /> 
+      <div class="row">
+        <div class="card card-body">
+          <form class="needs-validation" novalidate>
+            <div class="row">
+              <div class="mb-3">
+  <label for="dob" class="form-label">Fecha de Nacimiento</label>
+  <input type="date" class="form-control" id="dob" required>
+  <div class="invalid-feedback">La fecha de nacimiento no puede ser en el futuro.</div>
+</div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <br /> 
+      <div class="row">
+        <div class="card card-body">
+          <form class="needs-validation" novalidate>
+            <div class="row">
+              <div class="mb-3">
+  <label for="zip" class="form-label">Código Postal</label>
+  <input type="text" class="form-control" id="zip" pattern="\d{5}" required>
+  <div class="invalid-feedback">El código postal debe ser de 5 dígitos.</div>
+</div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <br />
+      <div class="row">
+        <div class="card card-body">
+          <form class="needs-validation" novalidate>
+            <div class="row">
+              <div class="mb-3">
+  <label for="score" class="form-label">Calificación</label>
+  <input type="number" class="form-control" id="score" min="0" max="10" step="0.5" required>
+  <div class="invalid-feedback">La calificación debe estar entre 0 y 10.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -100,6 +223,15 @@
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label for="country" class="form-label">País</label>
+  <select class="form-select" id="country" required>
+    <option value="">Seleccione un país...</option>
+    <option value="1">Estados Unidos</option>
+    <option value="2">Canadá</option>
+  </select>
+  <div class="invalid-feedback">Por favor, seleccione un país.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -107,10 +239,18 @@
           </form>
         </div>
       </div>
-      <br /> <div class="row">
+      <br />
+
+
+      <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="form-check mb-3">
+  <input type="checkbox" class="form-check-input" id="terms" required>
+  <label class="form-check-label" for="terms">Acepto los términos y condiciones</label>
+  <div class="invalid-feedback">Debe aceptar los términos y condiciones.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -118,10 +258,24 @@
           </form>
         </div>
       </div>
-      <br /> <div class="row">
+      <br />
+
+      <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label class="form-label">Género</label>
+  <div class="form-check">
+    <input type="radio" class="form-check-input" name="gender" id="male" required>
+    <label class="form-check-label" for="male">Masculino</label>
+  </div>
+  <div class="form-check">
+    <input type="radio" class="form-check-input" name="gender" id="female">
+    <label class="form-check-label" for="female">Femenino</label>
+    <div class="invalid-feedback">Debe seleccionar un género.</div>
+  </div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -129,10 +283,28 @@
           </form>
         </div>
       </div>
-      <br /> <div class="row">
+      <br />
+
+      <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label class="form-label">Intereses (seleccione al menos 2)</label>
+  <div class="form-check">
+    <input type="checkbox" class="form-check-input" id="interest1">
+    <label class="form-check-label" for="interest1">Deportes</label>
+  </div>
+  <div class="form-check">
+    <input type="checkbox" class="form-check-input" id="interest2">
+    <label class="form-check-label" for="interest2">Música</label>
+  </div>
+  <div class="form-check">
+    <input type="checkbox" class="form-check-input" id="interest3">
+    <label class="form-check-label" for="interest3">Cine</label>
+    <div class="invalid-feedback">Seleccione al menos 2.</div>
+  </div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -145,6 +317,11 @@
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label for="website" class="form-label">Sitio Web</label>
+  <input type="url" class="form-control" id="website" required>
+  <div class="invalid-feedback">Por favor, ingrese una URL válida.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -152,11 +329,16 @@
           </form>
         </div>
       </div>
-      <br />
+      <br /> 
       <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label for="fileUpload" class="form-label">Cargar Archivo</label>
+  <input type="file" class="form-control" id="fileUpload" required>
+  <div class="invalid-feedback">El archivo no debe superar los 5MB.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -164,11 +346,16 @@
           </form>
         </div>
       </div>
-      <br />
+      <br /> 
       <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label for="imageUpload" class="form-label">Cargar Imagen</label>
+  <input type="file" class="form-control" id="imageUpload" accept=".png, .jpg, .jpeg" required>
+  <div class="invalid-feedback">Solo se permiten imágenes PNG o JPG.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -176,11 +363,20 @@
           </form>
         </div>
       </div>
-      <br />
+      <br /> 
       <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="form-check">
+  <input type="checkbox" class="form-check-input" id="has-pet">
+  <label class="form-check-label" for="has-pet">Tengo una mascota</label>
+</div>
+<div id="pet-name-field" style="display:none;" class="mb-3">
+  <label for="pet-name" class="form-label">Nombre de la Mascota</label>
+  <input type="text" class="form-control" id="pet-name">
+  <div class="invalid-feedback">El nombre de la mascota es requerido.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -188,11 +384,16 @@
           </form>
         </div>
       </div>
-      <br />
+      <br /> 
       <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
             <div class="row">
+              <div class="mb-3">
+  <label for="cc-number" class="form-label">Número de Tarjeta</label>
+  <input type="text" class="form-control" id="cc-number" pattern="[0-9]{16}" required>
+  <div class="invalid-feedback">Ingrese un número de tarjeta de 16 dígitos.</div>
+</div>
               <div class="col-12">
                 <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
               </div>
@@ -201,73 +402,7 @@
         </div>
       </div>
       <br />
-      <div class="row">
-        <div class="card card-body">
-          <form class="needs-validation" novalidate>
-            <div class="row">
-              <div class="col-12">
-                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
-      <br /> <div class="row">
-        <div class="card card-body">
-          <form class="needs-validation" novalidate>
-            <div class="row">
-              <div class="col-12">
-                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
-      <br /> <div class="row">
-        <div class="card card-body">
-          <form class="needs-validation" novalidate>
-            <div class="row">
-              <div class="col-12">
-                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
-      <br /> <div class="row">
-        <div class="card card-body">
-          <form class="needs-validation" novalidate>
-            <div class="row">
-              <div class="col-12">
-                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
-      <br /> <div class="row">
-        <div class="card card-body">
-          <form class="needs-validation" novalidate>
-            <div class="row">
-              <div class="col-12">
-                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
-      <br /> <div class="row">
-        <div class="card card-body">
-          <form class="needs-validation" novalidate>
-            <div class="row">
-              <div class="col-12">
-                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
-              </div>
-            </div>
-          </form>
-        </div>
-      </div>
-      <br />
+     
       <div class="row">
         <div class="card card-body">
           <form class="needs-validation" novalidate>
@@ -293,8 +428,20 @@
           </form>
         </div>
       </div>
-      <br />
+      <br /> {% endcomment %}
 
+        {% comment %} <div class="row">
+        <div class="card card-body">
+          <form class="needs-validation" novalidate>
+            <div class="row">
+              <div class="col-12">
+                <button type="submit" class="btn btn-block btn-outline-primary">Enviar</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <br /> {% endcomment %}
       {% comment %} <div class="row">
         <div class="card card-body">
           <form class="row g-3 needs-validation" novalidate>
@@ -457,5 +604,5 @@
 {% endblock %}
 
 {% block js %}
-  <script src="{% static 'validaciones/formu1.js' %}"></script>
+  <script src="{% static 'validaciones/indexs.js' %}"></script>
 {% endblock %}
